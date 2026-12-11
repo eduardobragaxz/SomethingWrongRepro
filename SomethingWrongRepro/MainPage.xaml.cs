@@ -7,7 +7,7 @@ namespace SomethingWrongRepro;
 
 public sealed partial class MainPage : Page
 {
-    bool loadTextBlock;
+    readonly bool loadTextBlock;
     public MainPage()
     {
         InitializeComponent();
