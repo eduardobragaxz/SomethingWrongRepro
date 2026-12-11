@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "SomethingWrongRepro (Package)": {
+      "commandName": "MsixPackage"
+    },
+    "SomethingWrongRepro (Unpackaged)": {
+      "commandName": "Project"
+    }
+  }
+}
